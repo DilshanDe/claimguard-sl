@@ -1,0 +1,23 @@
+# env files
+.env
+.env.*
+!.env.example
+
+# node
+node_modules/
+dist/
+build/
+
+# python
+__pycache__/
+.venv/
+chroma_db/
+
+# flutter
+mobile/.dart_tool/
+mobile/build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
