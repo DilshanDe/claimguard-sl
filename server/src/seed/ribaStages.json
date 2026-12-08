@@ -1,0 +1,10 @@
+﻿[
+  { "stageNo": 0, "name": "Strategic Definition", "phase": "Pre-contract", "traditionalStages": ["Client Brief"] },
+  { "stageNo": 1, "name": "Preparation and Briefing", "phase": "Pre-contract", "traditionalStages": ["Investigation"] },
+  { "stageNo": 2, "name": "Concept Design", "phase": "Pre-contract", "traditionalStages": ["Sketch & Detail Design"] },
+  { "stageNo": 3, "name": "Spatial Coordination", "phase": "Pre-contract", "traditionalStages": ["Working Drawings"] },
+  { "stageNo": 4, "name": "Technical Design", "phase": "Pre-contract", "traditionalStages": ["Preparation of the tender document", "Tendering and tender evaluation", "Negotiation and contract awarding"] },
+  { "stageNo": 5, "name": "Manufacturing and Construction", "phase": "Post-contract", "traditionalStages": ["Before the commencement of work", "Execution of the work"] },
+  { "stageNo": 6, "name": "Handover", "phase": "Post-contract", "traditionalStages": ["Maintenance"] },
+  { "stageNo": 7, "name": "Use", "phase": "Post-contract", "traditionalStages": ["Maintenance"] }
+]

@@ -1,0 +1,22 @@
+﻿[
+  { "project": "Brigade HQ Building & Parade Ground at Rao Camp, Khassab", "country": "Oman", "claimType": "Incorrect interpretation of plans & specifications", "ribaStage": 4, "clauses": ["1.5", "1.10"] },
+  { "project": "New Masjid for 700 - RAFO Gallah", "country": "Oman", "claimType": "Client direct changes - omission", "ribaStage": 4, "clauses": ["12.4", "13.1"] },
+  { "project": "Construction of the Environmental Health Care Centre at Wudum", "country": "Oman", "claimType": "Default of contractor despite warnings by the Engineer", "ribaStage": 5, "clauses": ["11.8", "14.2"] },
+  { "project": "New Military Hospital, Salalah", "country": "Oman", "claimType": "Late submissions of shop drawings & samples", "ribaStage": 5, "clauses": ["8.4", "10.1", "11.1"] },
+  { "project": "ORS Accommodation", "country": "Not stated", "claimType": "Variation in estimated quantities", "ribaStage": 5, "clauses": ["13.1"] },
+  { "project": "Construction of 24 Apartments", "country": "Not stated", "claimType": "Submission of cost variation", "ribaStage": 4, "clauses": ["1.10", "13.7", "1.11"] },
+  { "project": "Construction of Frontier Camps", "country": "Oman", "claimType": "Duties and rights of the contractor", "ribaStage": 4, "clauses": ["1.5", "1.10"] },
+  { "project": "Construction of New Jetty at Wudam", "country": "Oman", "claimType": "Design/supervision lapses of consultant", "ribaStage": 5, "clauses": ["8.7"] },
+  { "project": "Rehabilitation and Resurfacing of the Southern Expressway", "country": "Sri Lanka", "claimType": "Unforeseeable physical condition", "ribaStage": 5, "clauses": ["1.9", "4.12", "8.4", "20.1"] },
+  { "project": "Aircraft Facility at RAFO", "country": "Oman", "claimType": "Rectification of the hand door", "ribaStage": 6, "clauses": ["11.8", "11.9"] },
+  { "project": "Construction of other ranks' barracks - IZKI", "country": "Oman", "claimType": "Claim of idle resources due to the COVID-19 pandemic", "ribaStage": 5, "clauses": ["18.0", "20.1", "17.3"] },
+  { "project": "RAFO Salalah Airbase", "country": "Oman", "claimType": "Claim for EOT on the COVID-19 pandemic", "ribaStage": 5, "clauses": ["8.3", "19.1", "20.1"] },
+  { "project": "Construction of Frontier Camps", "country": "Oman", "claimType": "Default of the contractor", "ribaStage": 5, "clauses": ["18.0", "7.2"] },
+  { "project": "Building Complex for Department of Anatomy (UOM)", "country": "Sri Lanka", "claimType": "EOT for exceptional adverse weather conditions", "ribaStage": 5, "clauses": ["8.4", "20.1"] },
+  { "project": "Building Complex for Department of Anatomy (UOM)", "country": "Sri Lanka", "claimType": "EOT due to the presidential election", "ribaStage": 5, "clauses": ["20.1", "13.7", "8.4"] },
+  { "project": "Building Complex for Department of Anatomy (UOM)", "country": "Sri Lanka", "claimType": "EOT due to the general election", "ribaStage": 5, "clauses": ["20.1", "13.7", "8.4"] },
+  { "project": "Building Complex for Department of Anatomy (UOM)", "country": "Sri Lanka", "claimType": "EOT for adverse weather condition", "ribaStage": 5, "clauses": ["8.4", "20.1"] },
+  { "project": "Building Complex for Department of Anatomy (UOM)", "country": "Sri Lanka", "claimType": "EOT for due performance and the COVID-19 epidemic", "ribaStage": 5, "clauses": ["8.4", "20.1"] },
+  { "project": "On-going project", "country": "Not stated", "claimType": "Additional cost due to war", "ribaStage": 5, "clauses": ["13.7"] },
+  { "project": "On-going project", "country": "Sri Lanka", "claimType": "EOT for Ditwa cyclone", "ribaStage": 5, "clauses": ["8.4", "19.1"] }
+]

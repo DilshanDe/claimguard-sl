@@ -1,4 +1,4 @@
-const express = require("express");
+﻿const express = require("express");
 const cors = require("cors");
 const morgan = require("morgan");
 const { notFound, errorHandler } = require("./middleware/errorHandler");
@@ -26,8 +26,8 @@ app.get("/api/health", (req, res) => {
   });
 });
 
-// Routes (Part B eke add karanawa)
-// app.use("/api/auth", require("./routes/authRoutes"));
+app.use("/api/auth", require("./routes/authRoutes"));
+app.use("/api", require("./routes/referenceRoutes"));
 
 app.use(notFound);
 app.use(errorHandler);
