@@ -6,8 +6,18 @@ const notFound = (req, res, next) => {
 
 // eslint-disable-next-line no-unused-vars
 const errorHandler = (err, req, res, next) => {
-  let statusCode = res.statusCode === 200 ? 500 : res.statusCode;
+  let statusCode = err.statusCode || (res.statusCode === 200 ? 500 : res.statusCode);
   let message = err.message || "Server error";
+
+  if (err.name === "MulterError") {
+    statusCode = 400;
+    if (err.code === "LIMIT_FILE_SIZE") message = "File is too large";
+  }
+
+  if (err.type === "entity.parse.failed") {
+    statusCode = 400;
+    message = "Invalid JSON body";
+  }
 
   if (err.name === "CastError") {
     statusCode = 400;
