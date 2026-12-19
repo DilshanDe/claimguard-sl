@@ -70,4 +70,34 @@ const me = asyncHandler(async (req, res) => {
   res.json({ success: true, user: userResponse(req.user) });
 });
 
-module.exports = { register, login, me };
+// PATCH /api/auth/me  { name, organization, fcmToken, currentPassword, newPassword }
+const updateMe = asyncHandler(async (req, res) => {
+  const user = await User.findById(req.user._id).select("+password");
+
+  if (req.body.name !== undefined) {
+    if (!String(req.body.name).trim()) {
+      res.status(400);
+      throw new Error("Name cannot be empty");
+    }
+    user.name = String(req.body.name).trim();
+  }
+  if (req.body.organization !== undefined) user.organization = req.body.organization;
+  if (req.body.fcmToken !== undefined) user.fcmToken = req.body.fcmToken || null;
+
+  if (req.body.newPassword) {
+    if (!req.body.currentPassword || !(await user.matchPassword(req.body.currentPassword))) {
+      res.status(400);
+      throw new Error("Current password is incorrect");
+    }
+    if (String(req.body.newPassword).length < 6) {
+      res.status(400);
+      throw new Error("New password must be at least 6 characters");
+    }
+    user.password = req.body.newPassword;
+  }
+
+  await user.save();
+  res.json({ success: true, user: userResponse(user) });
+});
+
+module.exports = { register, login, me, updateMe };

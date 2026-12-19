@@ -21,3 +21,6 @@ mobile/build/
 .DS_Store
 Thumbs.db
 .vscode/
+# uploaded claim documents (local storage)
+server/uploads/
+coverage/
